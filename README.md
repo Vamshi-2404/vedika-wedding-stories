@@ -1,6 +1,6 @@
 # Vedika — Wedding Stories
 
-[Live website](https://vedika-stories-vg24.spiritedfoxglove16.chatgpt.site) · [Wedding Stories](https://vedika-stories-vg24.spiritedfoxglove16.chatgpt.site/#stories) · [Studio enquiries](https://vedika-stories-vg24.spiritedfoxglove16.chatgpt.site/#studio)
+[Live website](https://vedika-wedding-stories.vercel.app) · [Wedding Stories](https://vedika-wedding-stories.vercel.app/#stories) · [Studio enquiries](https://vedika-wedding-stories.vercel.app/#studio)
 
 A wedding photography portfolio for a Hyderabad studio. Visitors can browse seven styles of photography, compare coverage options and prepare an enquiry for WhatsApp.
 
